@@ -1,0 +1,14 @@
+{
+  "name": "Chorely: household chores, shared fairly",
+  "short_name": "Chorely",
+  "description": "Plan the housework for everyone at home. Chores repeat on their own, turns rotate fairly, people who are away are skipped. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#2f6b4f",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
