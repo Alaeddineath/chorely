@@ -1,0 +1,11 @@
+{
+  "name": "chorely",
+  "version": "1.0.0",
+  "description": "Household chores, shared fairly. Chores repeat on their own, turns rotate, people who are away are skipped, and you can see who does their share. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
